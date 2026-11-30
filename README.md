@@ -4,7 +4,7 @@ Real-time trend detection for every public Bluesky post, running entirely in the
 
 **[Live demo](https://jetstream-phi.vercel.app)** · **[Case study](https://woodylovesboota.xyz/work/jetstream)**
 
-![Trend cards being drawn by a swarm of cursors](docs/trend-engine/screens/events-later-1440x900.png)
+![Trend cards being drawn by a swarm of cursors](.github/screenshot.png)
 
 The app subscribes to Bluesky Jetstream, the public WebSocket firehose, and finds what is spreading *unusually* right now. Each trend becomes a card on a canvas, drawn and labelled by a swarm of cursors. Every cursor is one real sampled post.
 
@@ -18,7 +18,7 @@ Always-popular words cannot rank on their own. A word like `trump` only surfaces
 
 ## Numbers
 
-All figures are measured, with raw data in [`docs/measurements`](docs/measurements) and [`docs/trend-engine`](docs/trend-engine).
+All figures are measured.
 
 | What | Result |
 |---|---|
@@ -56,8 +56,6 @@ Jetstream WS ──▶ Web Worker: sample gate ▶ parse ▶ dedup ▶ aggregate
 7. **Reconnects resume from a cursor.** Exponential backoff with jitter, failover across the four official Jetstream instances, and a replay of the gap without double counting.
 8. **Cold start.** A prior built from a recording (`public/prior.json`, ~50KB gzipped) plus IndexedDB memory across sessions, so the first minutes are not noise.
 
-Longer write-ups, in Korean: [architecture](docs/ARCHITECTURE.md), [measurements](docs/CASE-STUDY.md), [trend engine report](docs/trend-engine/FINAL_REPORT.md), [decision log](docs/trend-engine/DECISIONS.md).
-
 ## Testing
 
 - **Unit (Vitest), about 150 tests.** Tokenizers for English, Korean, Chinese and Japanese, counters, baselines, scoring scenarios, clustering, swarm layout.
@@ -91,7 +89,6 @@ components/swarm/   Cursor swarm and trend cards
 lib/swarm/          Layout and motion math
 scripts/            record, replay, build-prior, inject
 e2e/                Playwright tests
-docs/               Architecture, measurements, decisions
 ```
 
 ## Known limits

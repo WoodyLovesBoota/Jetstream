@@ -97,7 +97,7 @@ export function subscribeStream(listener: Listener): () => void {
       if (e.data.trend !== null) lastTrend = e.data.trend;
       for (const l of listeners) l(e.data);
 
-      // dev 관찰 핸들 — verify 스킬(headless 검증)이 읽는다
+      // dev 관찰 핸들 — headless 브라우저 검증에서 읽는다
       if (process.env.NODE_ENV !== "production") {
         (globalThis as Record<string, unknown>).__jetstream = e.data;
       }

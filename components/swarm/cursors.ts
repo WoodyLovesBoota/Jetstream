@@ -1,5 +1,4 @@
-// 멀티플레이어 커서 아이콘·색 — 레퍼런스(docs/swarm-reference.md 부록 cursors.ts)의 아이콘과
-// tagInk를 가져왔다(지시서 8.2 허용). 아이콘은 currentColor + 흰 외곽선이라 어떤 바탕 위에서도 읽힌다.
+// 멀티플레이어 커서 아이콘·색. 아이콘은 currentColor + 흰 외곽선이라 어떤 바탕 위에서도 읽힌다.
 
 export type Shape = "arrow" | "cross" | "text";
 

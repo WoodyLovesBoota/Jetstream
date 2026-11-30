@@ -1,4 +1,4 @@
-// 스웜 모션 수식 — 레퍼런스(docs/swarm-reference.md 2.3) 수치 그대로. 순수 함수라 테스트한다.
+// 스웜 모션 수식. 순수 함수라 테스트한다.
 
 export const DT_MAX = 0.05;
 export const SPRING_K = 38;

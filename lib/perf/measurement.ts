@@ -11,7 +11,7 @@
 
 import { RING_SECONDS, type FilterMode } from "@/lib/jetstream/protocol";
 
-/** 60초 고정 창 — 브리프의 "60초 구간 통계" */
+/** 60초 고정 창 */
 export const MEASURE_WINDOW_MS = 60_000;
 
 /** 초 단위 표본 하나(min·p50·avg·p95·max) */
